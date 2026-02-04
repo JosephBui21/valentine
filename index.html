@@ -139,9 +139,9 @@
     noBtn.style.left = Math.random() * maxX + "px";
     noBtn.style.top = Math.random() * maxY + "px";
 
-    if (noClicks <= messages.length) {
-      document.getElementById("question").innerText = messages[noClicks - 1];
-    }
+    const messageIndex = Math.min(noClicks - 1, messages.length - 1);
+    document.getElementById("question").innerText = messages[messageIndex];
+
   });
 
   // CONFETTI FUNCTIONS
